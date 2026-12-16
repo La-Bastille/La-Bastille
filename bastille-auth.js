@@ -29,9 +29,17 @@ window.openBastilleAccount = function () {
   let reading = null;
 
   async function request(name, args) {
-    const {data, error} = await supabase.rpc(name, args);
-    if (error) throw new Error(error.message);
-    return data;
+    for (let attempt = 0; ; attempt++) {
+      const {data, error, status} = await supabase.rpc(name, args);
+      if (!error) return data;
+      if (name !== "bastille_profile" || ![0,502,503,504,520,521,522,523,524,525,526].includes(status)) {
+        throw new Error(error.message);
+      }
+      if (attempt >= 2) {
+        throw new Error("Connexion acceptée, mais le profil est temporairement inaccessible. Recharge la page dans une minute sans recréer de compte.");
+      }
+      await new Promise(resolve => setTimeout(resolve, 1000 * (attempt + 1)));
+    }
   }
 
   async function identify(session) {
