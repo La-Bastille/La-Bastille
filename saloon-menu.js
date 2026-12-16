@@ -118,7 +118,7 @@ window.openSaloonMenu = function ({db, canEdit, money, costDetail, esc, toast}) 
     };
     sections.innerHTML = groups.length ? panels.map(panel => renderPanel(panel) + (panel.id==="menus" ? `
       <figure class="saloon-menu-portrait">
-        <img src="assets/la-bastille.webp" alt="La façade illuminée de La Bastille à Saint-Denis" width="2160" height="720" loading="lazy" decoding="async">
+        <img src="assets/la-bastille.webp?v=2" alt="La façade illuminée de La Bastille à Saint-Denis" width="2160" height="720" loading="lazy" decoding="async">
       </figure>
     ` : "")).join("") : "";
 

@@ -10,7 +10,7 @@
   --bastille-paper-ink: #0d1827;
   --bastille-paper-muted: #324c65;
   --bastille-dark-muted: #c5d5e1;
-  --bastille-city: url("assets/la-bastille.webp");
+  --bastille-city: url("assets/la-bastille.webp?v=2");
 }
 
 html { background: var(--bastille-shadow); }
