@@ -84,7 +84,7 @@ window.bastilleIngredientCost = function ingredientCost(id, ingredientsOf, price
 window.openLocalRegister = function (remote) {
   const key = "la-bastille-register-v1";
   const schema = {
-    cabinet_state: {id:1,cabinet_name:"Smithfield",place:"Valentine",cash_balance:0,menu_items:[]},
+    cabinet_state: {id:1,cabinet_name:"La Bastille",place:"Saint-Denis",cash_balance:0,menu_items:[]},
     navigation_preferences: {id:1,item_order:[],version:0},
     resources: {id:"", name:"", stock:0, unit_price:0, category:"", active:true},
     recipes: {id:"", name:"", product_resource_id:"", output_quantity:window.bastilleBatchSize, active:true, recipe_type:"autre"},
@@ -101,7 +101,7 @@ window.openLocalRegister = function (remote) {
   };
   const blank = () => Object.fromEntries(Object.entries(schema).map(([name,row]) =>
     [name, typeof row.id === "number" ? [structuredClone(row)] : []]));
-  const badBackup = () => new Error("Ce fichier n’est pas une sauvegarde Smithfield valide.");
+  const badBackup = () => new Error("Ce fichier n’est pas une sauvegarde valide de La Bastille.");
   const numericNullable = new Set(["unit_price","production_unit_cost","pharmacy_price","attachment_size"]);
   const validate = backup => {
     if (backup?.application !== "la-bastille" || backup.version !== 1 || !backup.tables) throw badBackup();
@@ -144,6 +144,10 @@ window.openLocalRegister = function (remote) {
         if (name === "cabinet_state" && typeof row.telegram_owner_name === "string") record.telegram_owner_name = row.telegram_owner_name;
         if (name === "cabinet_state" && typeof row.telegram === "string") record.telegram = row.telegram;
         if (name === "attachments" && !/^data:[\w.+/-]+;base64,[\w+/=]*$/.test(record.data)) throw badBackup();
+        if (name === "cabinet_state") {
+          if (/^Smithfields?$/i.test(record.cabinet_name?.trim())) record.cabinet_name = "La Bastille";
+          if (/^Valentine$/i.test(record.place?.trim())) record.place = "Saint-Denis";
+        }
         return record;
       });
     }
@@ -180,7 +184,7 @@ window.openLocalRegister = function (remote) {
     pendingWrite = next.catch(() => {});
     return next;
   }
-  const actor = tables => remote?.profile()?.display_name || tables.cabinet_state[0].telegram_owner_name || "Smithfield";
+  const actor = tables => remote?.profile()?.display_name || tables.cabinet_state[0].telegram_owner_name || "La Bastille";
   const status = (data,error=null) => ({data,error});
   const now = () => new Date().toISOString();
   const uid = () => crypto.randomUUID?.() || [...crypto.getRandomValues(new Uint32Array(4))].map(n=>n.toString(16)).join("-");

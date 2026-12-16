@@ -1,32 +1,32 @@
 :root {
-  --bastille-shadow: #1b1512;
-  --bastille-mahogany: #30221b;
-  --bastille-wine: #5d302c;
-  --bastille-brass: #be9863;
-  --bastille-gold: #ebce9d;
-  --bastille-cream: #fff0dc;
-  --bastille-paper: #f1e4ce;
-  --bastille-paper-field: #fff8eb;
-  --bastille-paper-ink: #302019;
-  --bastille-paper-muted: #604538;
-  --bastille-dark-muted: #e3c9ad;
-  --bastille-valley: url("assets/bastille-vallee.webp");
+  --bastille-shadow: #05070b;
+  --bastille-mahogany: #0d1827;
+  --bastille-wine: #0b2d52;
+  --bastille-brass: #5c86ad;
+  --bastille-gold: #8fb4d3;
+  --bastille-cream: #f2efe6;
+  --bastille-paper: #f2efe6;
+  --bastille-paper-field: #fffef9;
+  --bastille-paper-ink: #0d1827;
+  --bastille-paper-muted: #324c65;
+  --bastille-dark-muted: #c5d5e1;
+  --bastille-city: url("assets/la-bastille.webp");
 }
 
 html { background: var(--bastille-shadow); }
 
 body {
   background:
-    linear-gradient(180deg, #1b1512, #1b151266 45%, #1b151244) center bottom / 100% max(23.4rem, 33.34vw) no-repeat fixed,
-    var(--bastille-valley) center bottom / max(100%, 70rem) auto no-repeat fixed,
+    linear-gradient(180deg, #05070b, #05070b66 45%, #05070b44) center bottom / 100% max(23.4rem, 33.34vw) no-repeat fixed,
+    var(--bastille-city) center bottom / max(100%, 70rem) auto no-repeat fixed,
     var(--bastille-shadow) !important;
   color: var(--bastille-cream) !important;
 }
 
 .bastille-gate {
   background:
-    linear-gradient(180deg, #18141173, #18141159 50%, #1814113d),
-    var(--bastille-valley) center / cover no-repeat,
+    linear-gradient(180deg, #07111d73, #07111d59 50%, #07111d3d),
+    var(--bastille-city) center / cover no-repeat,
     var(--bastille-shadow) !important;
 }
 
@@ -35,7 +35,7 @@ body {
   border: 3px double var(--bastille-brass) !important;
   border-image: none !important;
   border-radius: 6px;
-  box-shadow: 0 16px 48px #18110ebb;
+  box-shadow: 0 16px 48px #05070bbb;
   color: var(--bastille-paper-ink) !important;
 }
 
@@ -54,13 +54,13 @@ body {
 #bastilleGateMessage { margin: 0.75rem 0 0; }
 
 .sidebar, .topbar {
-  background: linear-gradient(140deg, #403027, var(--bastille-mahogany) 58%, var(--bastille-shadow)) !important;
+  background: linear-gradient(140deg, #13243a, var(--bastille-mahogany) 58%, var(--bastille-shadow)) !important;
   border-color: var(--bastille-brass) !important;
-  box-shadow: inset 0 0 0 3px #1b1110, inset 0 0 0 4px #b58a4e50, 0 4px 14px #0007 !important;
+  box-shadow: inset 0 0 0 3px #080d14, inset 0 0 0 4px #8fb4d350, 0 4px 14px #0007 !important;
 }
 
 .sidebar .brand h1, .sidebar .nav button, .sidebar .user-box strong { color: var(--bastille-cream) !important; }
-.sidebar .brand p, .sidebar .user-box, .topbar p { color: #d9be9d !important; }
+.sidebar .brand p, .sidebar .user-box, .topbar p { color: #c5d5e1 !important; }
 
 .sidebar .brand .seal {
   aspect-ratio: 1;
@@ -70,16 +70,16 @@ body {
   place-items: center;
   border-radius: 50% !important;
   border: 3px double var(--bastille-brass) !important;
-  background: radial-gradient(circle at 35% 28%, #75333c, #341418 75%) !important;
+  background: radial-gradient(circle at 35% 28%, #123f6f, #080d14 75%) !important;
   color: var(--bastille-gold) !important;
   font: bold 23px/1 Georgia, serif;
   letter-spacing: -.09em;
-  box-shadow: 0 0 0 2px #1b1110 !important;
+  box-shadow: 0 0 0 2px #080d14 !important;
 }
 
 .sidebar .nav button.active,
 .sidebar .nav button:hover {
-  background: linear-gradient(100deg, var(--bastille-wine), #3b2521) !important;
+  background: linear-gradient(100deg, var(--bastille-wine), #123f6f) !important;
   border-color: var(--bastille-brass) !important;
   box-shadow: inset 3px 0 var(--bastille-brass);
 }
@@ -92,13 +92,13 @@ body {
 }
 
 .topbar-bureau-shortcut, .btn:not(.ghost):not(.secondary):not(.good):not(.danger):not(:disabled) {
-  background: linear-gradient(var(--bastille-wine), #411f1c) !important;
+  background: linear-gradient(var(--bastille-wine), #102c4a) !important;
   border-color: var(--bastille-brass) !important;
   color: var(--bastille-cream) !important;
 }
 
 #dashboard {
-  background: linear-gradient(145deg, #30221be8, #1b1512ca) !important;
+  background: linear-gradient(145deg, #0d1827e8, #05070bca) !important;
   border-color: var(--bastille-brass);
 }
 
@@ -108,7 +108,7 @@ body {
   border: 3px double var(--bastille-brass);
   border-radius: 6px;
   background: var(--bastille-shadow);
-  box-shadow: 0 6px 18px #130e0a66;
+  box-shadow: 0 6px 18px #05070b66;
 }
 
 .bastille-hero img {
@@ -138,7 +138,7 @@ main .card.metric .label { align-items: start; }
 main .metric .value { white-space: normal; }
 
 main .card.metric.accent {
-  background: linear-gradient(140deg, var(--bastille-wine), #38211e) !important;
+  background: linear-gradient(140deg, var(--bastille-wine), #13243a) !important;
   border: 1px solid var(--bastille-brass) !important;
   border-image: none !important;
   padding: 14px 29px !important;
@@ -214,7 +214,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
 }
 
 :where(a, button, input, select, textarea):focus-visible {
-  outline: 2px solid #cc9446;
+  outline: 2px solid #5c86ad;
   outline-offset: 2px;
 }
 
@@ -223,7 +223,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   .bastille-hero img {
     aspect-ratio: 1.5;
     object-fit: cover;
-    object-position: 94% center;
+    object-position: 58% center;
   }
   main .card.metric.accent { padding: 14px 18px !important; }
 }
@@ -239,7 +239,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
     color: var(--bastille-paper-ink);
   }
 
-  main .card.metric.accent { background: linear-gradient(140deg, var(--bastille-wine), #38211e) !important; }
+  main .card.metric.accent { background: linear-gradient(140deg, var(--bastille-wine), #13243a) !important; }
 
   .card .card-body :is(.hint, .muted, .empty),
   .card .field label,
@@ -252,7 +252,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   #pharmacy .pharmacy-qty-box input {
     background: var(--bastille-paper-field);
     color: var(--bastille-paper-ink);
-    border-color: #916b43;
+    border-color: #557a99;
   }
 
   .card .card-body :is(input, textarea)::placeholder,
@@ -262,25 +262,25 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   }
 
   .card .card-body :is(.warning, .recipe-note) {
-    background: #eedac0;
-    color: #542723;
+    background: #dedbd2;
+    color: #102c4a;
   }
 
   .card .card-body .craft-order-provider { color: var(--bastille-paper-muted); }
   .card .card-body .craft-order-provider.bad { color: #802522; }
-  #recentPanel strong { color: #703815 !important; }
+  #recentPanel strong { color: #123f6f !important; }
   .card .card-body .good { color: #265b32; }
   .card .card-body .bad { color: #802522; }
   .card .card-body button.good { color: #fff4de; }
   .card .card-body button.bad { color: #fff4de; }
 
-  .card .orders-table .order-status.status-a-commander { background: #532631; color: #fff2dd; }
+  .card .orders-table .order-status.status-a-commander { background: #102c4a; color: #fff2dd; }
   .card .orders-table .order-status.status-en-cours { background: #295037; color: #f1ffef; }
   .card .orders-table .order-status.status-livre { background: #612524; color: #fff0e3; }
   .card .orders-table .order-status:disabled { opacity: 1; }
   .card .supplier-group-total {
-    background: #371c18;
-    color: #ffe5ad;
+    background: #0d1827;
+    color: #f2efe6;
   }
 
   .card .card-body.westlegacy-panel {
@@ -305,7 +305,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   #bureau .bureau-delete { opacity: 1; color: #802522; }
   #bureau .bureau-file-card { background: var(--bastille-mahogany); color: var(--bastille-cream); }
   #bureau .bureau-file-size { color: var(--bastille-dark-muted); }
-  #bureau .bureau-composer { background: #e8d4b6; }
+  #bureau .bureau-composer { background: #dedbd2; }
 
   #pharmacy :is(.pharmacy-glass-ledger, .pharmacy-glass-ledger-head, .pharmacy-glass-ledger-foot) {
     background: var(--bastille-paper);
@@ -315,9 +315,9 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   .btn:disabled {
     opacity: 1;
     filter: none;
-    background: #e0d2bd !important;
-    color: #5d4a3d !important;
-    border-color: #9b8269 !important;
+    background: #dedbd2 !important;
+    color: #324c65 !important;
+    border-color: #5c86ad !important;
     box-shadow: none;
   }
 
@@ -343,30 +343,30 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
 }
 
 @font-face {
-  font-family: "Smithfield Rye";
+  font-family: "Bastille Rye";
   src: url("assets/fonts/rye.woff2") format("woff2");
   font-display: swap;
 }
 @font-face {
-  font-family: "Smithfield Fell";
+  font-family: "Bastille Fell";
   src: url("assets/fonts/im-fell-english.woff2") format("woff2");
   font-display: swap;
 }
 
 .saloon-menu-sheet {
-  --menu-ink: #362419;
-  --menu-wine: #612c26;
-  --menu-rule: #9f794d;
+  --menu-ink: #0d1827;
+  --menu-wine: #0b2d52;
+  --menu-rule: #5c86ad;
   width: 100%;
   container-type: inline-size;
   padding: clamp(0.7rem, 2.4vw, 2.5rem);
-  border: 7px double #84623c;
-  box-shadow: inset 0 0 3rem #98713a4a, 0 10px 24px #140b07a6;
+  border: 7px double #345675;
+  box-shadow: inset 0 0 3rem #5c86ad4a, 0 10px 24px #05070ba6;
   background:
-    repeating-linear-gradient(5deg, #99754806 0 1px, transparent 1px 5px),
-    radial-gradient(ellipse at 48% 32%, #fff4d8, #ead3a8 80%, #d9b786);
+    repeating-linear-gradient(5deg, #5c86ad06 0 1px, transparent 1px 5px),
+    radial-gradient(ellipse at 48% 32%, #fffef9, #f2efe6 80%, #dedbd2);
   color: var(--menu-ink);
-  font-family: "Smithfield Fell", Georgia, serif;
+  font-family: "Bastille Fell", Georgia, serif;
 }
 
 .saloon-menu-masthead {
@@ -379,20 +379,20 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
 }
 .saloon-menu-masthead p {
   margin: 0;
-  color: #634329;
+  color: #123f6f;
   font-size: 0.9rem;
   letter-spacing: 0.17em;
   text-transform: uppercase;
 }
 .saloon-menu-masthead .saloon-menu-name {
-  font-family: "Smithfield Rye", Georgia, serif;
+  font-family: "Bastille Rye", Georgia, serif;
   font-size: clamp(1.05rem, 2vi, 1.65rem);
   letter-spacing: 0.12em;
 }
 .saloon-menu-masthead h2 {
   margin: 0.2rem 0 0.35rem;
-  font: normal clamp(2.35rem, 4.7vi, 4.5rem)/1.04 "Smithfield Rye", Georgia, serif;
-  text-shadow: 1px 2px #dbbd8d;
+  font: normal clamp(2.35rem, 4.7vi, 4.5rem)/1.04 "Bastille Rye", Georgia, serif;
+  text-shadow: 1px 2px #8fb4d3;
 }
 
 .saloon-menu-sections {
@@ -421,7 +421,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   --menu-price-width: clamp(3.9rem, 5cqi, 5.45rem);
   min-width: 0;
   padding: clamp(0.55rem, 1.2cqi, 1.05rem);
-  border: 3px double #a17b51;
+  border: 3px double #5c86ad;
   background: #fffae52e;
 }
 .saloon-menu-panel h3 {
@@ -430,7 +430,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   gap: 0.55rem;
   margin: 0 0 0.65rem;
   color: var(--menu-wine);
-  font: normal clamp(1.18rem, 2.15vi, 1.85rem)/1.2 "Smithfield Rye", Georgia, serif;
+  font: normal clamp(1.18rem, 2.15vi, 1.85rem)/1.2 "Bastille Rye", Georgia, serif;
   text-align: center;
 }
 .saloon-menu-panel h3::before, .saloon-menu-panel h3::after {
@@ -443,8 +443,8 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   position: relative;
   min-height: 9.2rem;
   margin: 0;
-  border: 4px double #84623c;
-  background: #554030;
+  border: 4px double #345675;
+  background: #0d1827;
   overflow: hidden;
 }
 .saloon-menu-portrait img {
@@ -453,8 +453,8 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   height: 100%;
   min-height: inherit;
   object-fit: cover;
-  object-position: 91% center;
-  filter: sepia(0.78) saturate(0.72) contrast(1.03);
+  object-position: 58% center;
+  filter: saturate(.88);
 }
 
 .saloon-menu-status:empty { display: none; }
@@ -469,7 +469,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
 }
 .saloon-menu-rate-labels {
   margin-bottom: 0.3rem;
-  color: #69462d;
+  color: #102c4a;
   font-family: Georgia, serif;
   font-size: 0.69rem;
   font-weight: 700;
@@ -502,7 +502,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   content: "";
   flex: 1;
   min-width: 0.45rem;
-  border-bottom: 1px dotted #a37b4c;
+  border-bottom: 1px dotted #5c86ad;
 }
 .saloon-menu-rate {
   overflow-wrap: anywhere;
@@ -533,9 +533,9 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
 .saloon-menu-editor-table :is(th,td) { text-align: left; }
 #manageSaloonMenu .saloon-menu-editor-category th {
   padding: 0.6rem 0.75rem;
-  background-color: #e6d1b3 !important;
-  color: #572822 !important;
-  border-top: 2px solid #a37b4c;
+  background-color: #dedbd2 !important;
+  color: #102c4a !important;
+  border-top: 2px solid #5c86ad;
   font-size: 0.95rem;
 }
 .saloon-menu-row-actions { display: flex; flex-wrap: wrap; gap: 0.35rem; }
@@ -556,7 +556,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
 }
 .recipe-card {
   margin-bottom: 0.45rem;
-  border: 1px solid #af8d6a;
+  border: 1px solid #8fb4d3;
   border-radius: 4px;
   background: var(--bastille-paper-field);
 }
@@ -570,7 +570,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
 }
 .recipe-card summary strong::before { content: "▸ "; color: var(--bastille-wine); }
 .recipe-card[open] summary strong::before { content: "▾ "; }
-.recipe-card[open] summary { border-bottom: 1px solid #af8d6a; }
+.recipe-card[open] summary { border-bottom: 1px solid #8fb4d3; }
 .recipe-card-composition { overflow-wrap: anywhere; color: var(--bastille-paper-muted); }
 .recipe-card-unit-cost { white-space: nowrap; color: var(--bastille-wine); }
 .recipe-editor { padding: clamp(0.7rem, 2vw, 1.25rem); }
@@ -586,7 +586,7 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   min-width: 0;
   margin: 0;
   padding: 0.65rem;
-  border: 1px solid #bea582;
+  border: 1px solid #8fb4d3;
 }
 .recipe-components legend { color: var(--bastille-wine); padding: 0 0.3rem; }
 .recipe-component {
@@ -604,3 +604,20 @@ main .card.metric.accent .sub { color: var(--bastille-gold) !important; }
   .recipe-card summary { grid-template-columns: minmax(0,1fr) auto; }
   .recipe-card-composition { grid-row: 2; grid-column: 1/-1; }
 }
+
+.bastille-gate {background-position:center, 36% center, center!important}
+#bastilleGate .card {text-align:center;box-shadow:0 12px 58px #05070bba,inset 0 0 0 5px #f2efe6,inset 0 0 0 6px #8fb4d3!important}
+#bastilleGate .field{text-align:left}
+#bastilleGate .field label {color:#102c4a!important}
+#bastilleGate input {background:#fffef9!important;color:#080d14!important;border:1px solid #5c86ad!important}
+#bastilleGate input:focus-visible {outline:2px solid #123f6f;outline-offset:2px}
+#bastilleGate .btn.secondary,#bastilleGate .btn.ghost {background:#f2efe6!important;color:#0b2d52!important;border:1px solid #5c86ad!important}
+#bastilleGate .form-actions {justify-content:center}
+#bastilleGate .btn:hover {background:#123f6f!important;color:white!important}
+#bastilleGateTitle {color:#0b2d52!important;text-shadow:none!important;letter-spacing:0;text-transform:none}
+#bastilleGateMessage {color:#812729!important}
+.bastille-location {font:bold 12px Georgia,serif;letter-spacing:.18em;color:#345675;margin:.6rem 0;text-transform:uppercase}
+.sidebar .brand h1{font-size:clamp(18px,1.55vw,26px)!important}
+#pharmacy .pharmacy-photo-bg {object-fit:cover;clip-path:inset(0 0 12%);height:116%;object-position:center}
+#pharmacy .pharmacy-photo-bg{filter:brightness(.85)}
+@media(max-height:650px){.bastille-gate .gate-seal{display:none}}
